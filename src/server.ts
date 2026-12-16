@@ -162,7 +162,7 @@ export function createMontiMcpServer(options: MontiMcpServerOptions): McpServer 
     {
       title: 'Get Trace Detail',
       description:
-        'Get detailed events timeline for a specific method trace. Returns the full breakdown of what happened during the method execution.',
+        'Get detailed events timeline for a specific method, publication or HTTP trace, using an ID from get_method_traces, get_subscription_traces or get_http_traces. Returns the full breakdown of what happened during execution, including the messages it waited on.',
     },
     getTraceDetailSchema,
     (client, input) => getTraceDetail(client, input),

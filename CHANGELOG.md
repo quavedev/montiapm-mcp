@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.3
+
+- Fixed `get_trace_detail` for publication and HTTP traces. It only looked up method traces, so IDs from `get_subscription_traces` and `get_http_traces` always returned "not found". Results now include `publication` or `route` for those traces.
+- Fixed `get_trace_detail` failing with "Invalid time value" on real traces. Monti returns events as `[type, duration, data]` arrays, but they were read as objects with `at` and `endAt`. Timeline entries in this format have no `startTime`, because Monti only sends durations.
+
 ## 1.5.2
 
 - The npm package now ships only the built `dist/` bundle, `README.md` and `CHANGELOG.md`, through a `files` list. Earlier versions also included `src/`, `tests/`, `scripts/` and config files.

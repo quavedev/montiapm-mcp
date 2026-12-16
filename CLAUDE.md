@@ -74,7 +74,7 @@ Requires valid `MONTI_APP_ID` and `MONTI_APP_SECRET` environment variables.
 | Tool | Purpose |
 |------|---------|
 | `get_method_traces` | Retrieve method execution traces |
-| `get_trace_detail` | Get detailed events for a specific trace |
+| `get_trace_detail` | Get detailed events for a specific method, publication or HTTP trace |
 | `get_subscription_traces` | Retrieve subscription/publication traces |
 | `get_http_traces` | Retrieve HTTP request traces |
 | `get_observer_traces` | Retrieve observer traces |
