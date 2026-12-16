@@ -162,7 +162,7 @@ Get actionable advice:
 | Tool | Description |
 |------|-------------|
 | `get_method_traces` | Retrieve method execution traces with time spent in DB, compute, HTTP, etc. |
-| `get_trace_detail` | Get detailed events timeline for a specific trace |
+| `get_trace_detail` | Get detailed events timeline for a specific method, publication or HTTP trace |
 | `get_subscription_traces` | Retrieve publication/subscription traces |
 | `get_http_traces` | Retrieve HTTP request traces with performance metrics |
 | `get_error_traces` | Retrieve error occurrence traces with filtering by type, status, and message |
